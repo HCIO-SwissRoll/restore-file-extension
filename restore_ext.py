@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
+r"""
 文件扩展名还原工具（Rust 核心 + Python 外壳）
 魔数匹配与 OGG/MP4 流检测由 Rust 原生模块完成。
 
